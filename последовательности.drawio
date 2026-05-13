@@ -1,0 +1,124 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.17 Chrome/128.0.6613.36 Electron/32.0.1 Safari/537.36">
+  <diagram name="Страница — 1" id="XgZSqLuLs8dIj8O7BVhe">
+    <mxGraphModel dx="2828" dy="1486" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="4681" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;" value="Пациент" vertex="1">
+          <mxGeometry height="949" width="35" x="640" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;" value="Сайт клиники" vertex="1">
+          <mxGeometry height="949" width="200" x="1000" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-3" parent="XNuR7I0bbIrdBr2OOei8-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0}" value="" vertex="1">
+          <mxGeometry height="144" width="10" x="95" y="107" as="geometry" />
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-4" parent="XNuR7I0bbIrdBr2OOei8-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0}" value="" vertex="1">
+          <mxGeometry height="62" width="10" x="95" y="293" as="geometry" />
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-5" parent="XNuR7I0bbIrdBr2OOei8-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0}" value="" vertex="1">
+          <mxGeometry height="144" width="10" x="95" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;" value="Регистратура" vertex="1">
+          <mxGeometry height="949" width="35" x="1326" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-7" parent="XNuR7I0bbIrdBr2OOei8-6" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0}" value="" vertex="1">
+          <mxGeometry height="166" width="10" x="12.5" y="626" as="geometry" />
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-10" edge="1" parent="1" source="XNuR7I0bbIrdBr2OOei8-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="XNuR7I0bbIrdBr2OOei8-3" value="Запрос на запись к врачу">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="916" y="677" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-12" edge="1" parent="1" source="XNuR7I0bbIrdBr2OOei8-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="XNuR7I0bbIrdBr2OOei8-1" value="Расчёт и предложение (стоимость)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="917" y="811" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-13" edge="1" parent="1" source="XNuR7I0bbIrdBr2OOei8-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="XNuR7I0bbIrdBr2OOei8-4" value="Выбор времени на прием, деньги на оплату">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="916" y="863" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-14" edge="1" parent="1" source="XNuR7I0bbIrdBr2OOei8-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="XNuR7I0bbIrdBr2OOei8-1" value="Полис ДМС и мед. карта">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="917" y="915" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-15" edge="1" parent="1" source="XNuR7I0bbIrdBr2OOei8-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="XNuR7I0bbIrdBr2OOei8-5" value="Заявление о страховом случае">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="916" y="1062" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-17" edge="1" parent="1" source="XNuR7I0bbIrdBr2OOei8-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="XNuR7I0bbIrdBr2OOei8-7" value="Уведомление об убытке">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1261" y="1196" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-18" edge="1" parent="1" source="XNuR7I0bbIrdBr2OOei8-7" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="XNuR7I0bbIrdBr2OOei8-2" value="Запрос мед. оценки">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1260" y="1248" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-19" edge="1" parent="1" source="XNuR7I0bbIrdBr2OOei8-2" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="XNuR7I0bbIrdBr2OOei8-7" value="Результаты мед. оценки">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1257" y="1300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-20" edge="1" parent="1" source="XNuR7I0bbIrdBr2OOei8-7" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="XNuR7I0bbIrdBr2OOei8-2" value="Решение по урегулированию страхового случая">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1260" y="1352" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-21" edge="1" parent="1" source="XNuR7I0bbIrdBr2OOei8-2" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="XNuR7I0bbIrdBr2OOei8-1" value="Выплатить страховое возмещение">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="919" y="1404" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-24" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;Проверка лимита страховки&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="170" x="1135" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-25" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <Array as="points">
+              <mxPoint x="1160" y="1100" />
+              <mxPoint x="1160" y="1140" />
+            </Array>
+            <mxPoint x="1110" y="1100" as="sourcePoint" />
+            <mxPoint x="1110" y="1140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-27" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="Оказание услуги" vertex="1">
+          <mxGeometry height="30" width="120" x="820" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="XNuR7I0bbIrdBr2OOei8-29" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;startArrow=classic;startFill=1;" target="XNuR7I0bbIrdBr2OOei8-2" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <Array as="points" />
+            <mxPoint x="660" y="970" as="sourcePoint" />
+            <mxPoint x="760" y="970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
